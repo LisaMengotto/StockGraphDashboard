@@ -3,30 +3,14 @@
   "sourceSymbol": "lrcx",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-11-28T04:47:45Z",
+  "retrievedAt": "2026-12-01T11:59:12Z",
   "fundamentals": {
-    "marketCap": 240702759990.0,
+    "marketCap": 256155005260.0,
     "revenue": 23232690000.0,
     "revenuePeriod": "6/28/2026",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-11-18",
-      "open": 63.699,
-      "high": 63.727,
-      "low": 62.479,
-      "close": 63.58,
-      "volume": 10012250
-    },
-    {
-      "date": "2021-11-19",
-      "open": 63.64,
-      "high": 65.7,
-      "low": 63.313,
-      "close": 64.45,
-      "volume": 18333840
-    },
     {
       "date": "2021-11-22",
       "open": 65.0917,
@@ -10090,6 +10074,22 @@
       "low": 171.53,
       "close": 185.01,
       "volume": 21505520
+    },
+    {
+      "date": "2026-11-27",
+      "open": 193.18,
+      "high": 194.44,
+      "low": 182.72,
+      "close": 192.69,
+      "volume": 7524206
+    },
+    {
+      "date": "2026-11-30",
+      "open": 197.465,
+      "high": 202.91,
+      "low": 195.36,
+      "close": 198.08,
+      "volume": 18473750
     }
   ]
 }
