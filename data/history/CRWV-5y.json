@@ -3,9 +3,9 @@
   "sourceSymbol": "crwv",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-01T12:00:18Z",
+  "retrievedAt": "2026-12-02T18:22:51Z",
   "fundamentals": {
-    "marketCap": 27675429817.0,
+    "marketCap": 29154891081.0,
     "revenue": 5131000000.0,
     "revenuePeriod": "12/31/2025",
     "source": "Nasdaq summary and annual financials"
@@ -3378,6 +3378,14 @@
       "low": 43.16,
       "close": 47.96,
       "volume": 65857800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 48.34,
+      "high": 52.59,
+      "low": 47.94,
+      "close": 51.03,
+      "volume": 51076380
     }
   ]
 }

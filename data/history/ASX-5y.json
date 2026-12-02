@@ -3,9 +3,9 @@
   "sourceSymbol": "asx",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-01T12:00:00Z",
+  "retrievedAt": "2026-12-02T18:22:32Z",
   "fundamentals": {
-    "marketCap": 77941457685.0,
+    "marketCap": 76516242459.0,
     "revenue": 20540339000.0,
     "revenuePeriod": "12/31/2025",
     "source": "Nasdaq summary and annual financials"
@@ -10090,6 +10090,14 @@
       "low": 32.87,
       "close": 33.27,
       "volume": 10166120
+    },
+    {
+      "date": "2026-12-01",
+      "open": 34.62,
+      "high": 35.445,
+      "low": 34.09,
+      "close": 35.33,
+      "volume": 10348530
     }
   ]
 }
