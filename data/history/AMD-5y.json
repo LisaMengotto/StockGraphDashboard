@@ -3,22 +3,14 @@
   "sourceSymbol": "amd",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-04T11:36:19Z",
+  "retrievedAt": "2026-12-05T04:33:56Z",
   "fundamentals": {
-    "marketCap": 765930905687.0,
+    "marketCap": 746386359081.0,
     "revenue": 34639000000.0,
     "revenuePeriod": "12/27/2025",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-11-24",
-      "open": 149.46,
-      "high": 157.93,
-      "low": 147.19,
-      "close": 157.8,
-      "volume": 60677060
-    },
     {
       "date": "2021-11-26",
       "open": 155.8,
@@ -10098,6 +10090,14 @@
       "low": 464.72,
       "close": 490.43,
       "volume": 28221360
+    },
+    {
+      "date": "2026-12-04",
+      "open": 465.19,
+      "high": 466.0,
+      "low": 441.35,
+      "close": 451.14,
+      "volume": 34688850
     }
   ]
 }
