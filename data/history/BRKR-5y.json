@@ -3,22 +3,14 @@
   "sourceSymbol": "brkr",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-05T04:34:51Z",
+  "retrievedAt": "2026-12-08T08:23:24Z",
   "fundamentals": {
-    "marketCap": 9294684351.0,
+    "marketCap": 9157234205.0,
     "revenue": 3436500000.0,
     "revenuePeriod": "12/31/2025",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-11-26",
-      "open": 84.97,
-      "high": 87.22,
-      "low": 82.99,
-      "close": 83.22,
-      "volume": 4602006
-    },
     {
       "date": "2021-11-29",
       "open": 83.3,
@@ -10098,6 +10090,14 @@
       "low": 59.07,
       "close": 60.87,
       "volume": 2066792
+    },
+    {
+      "date": "2026-12-07",
+      "open": 59.44,
+      "high": 60.8,
+      "low": 58.91,
+      "close": 59.95,
+      "volume": 1448769
     }
   ]
 }

@@ -3,22 +3,14 @@
   "sourceSymbol": "nvda",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-05T04:33:15Z",
+  "retrievedAt": "2026-12-08T08:21:48Z",
   "fundamentals": {
-    "marketCap": 3340983000000.0,
+    "marketCap": 3215422000000.0,
     "revenue": 215938000000.0,
     "revenuePeriod": "1/25/2026",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-11-26",
-      "open": 32.6,
-      "high": 32.71,
-      "low": 31.35,
-      "close": 31.503,
-      "volume": 283068900
-    },
     {
       "date": "2021-11-29",
       "open": 32.366,
@@ -10098,6 +10090,14 @@
       "low": 136.51,
       "close": 138.81,
       "volume": 345830900
+    },
+    {
+      "date": "2026-12-07",
+      "open": 129.68,
+      "high": 132.46,
+      "low": 126.54,
+      "close": 130.87,
+      "volume": 330566300
     }
   ]
 }
