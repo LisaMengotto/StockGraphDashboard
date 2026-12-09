@@ -3,9 +3,9 @@
   "sourceSymbol": "asml",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-08T08:22:47Z",
+  "retrievedAt": "2026-12-09T07:47:09Z",
   "fundamentals": {
-    "marketCap": 520683848708.0,
+    "marketCap": 498730458510.0,
     "revenue": 38366200000.0,
     "revenuePeriod": "12/31/2025",
     "source": "Nasdaq summary and annual financials"
@@ -10098,6 +10098,14 @@
       "low": 1305.16,
       "close": 1333.57,
       "volume": 2050337
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1346.24,
+      "high": 1353.6,
+      "low": 1324.0611,
+      "close": 1329.57,
+      "volume": 1363795
     }
   ]
 }
