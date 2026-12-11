@@ -3,22 +3,14 @@
   "sourceSymbol": "nvmi",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-10T11:24:06Z",
+  "retrievedAt": "2026-12-11T12:11:26Z",
   "fundamentals": {
-    "marketCap": 9730356878.0,
+    "marketCap": 9423651198.0,
     "revenue": 880577000.0,
     "revenuePeriod": "12/31/2025",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-11-30",
-      "open": 130.29,
-      "high": 132.89,
-      "low": 125.53,
-      "close": 128.55,
-      "volume": 279925
-    },
     {
       "date": "2021-12-01",
       "open": 132.08,
@@ -10106,6 +10098,14 @@
       "low": 298.68,
       "close": 307.43,
       "volume": 490674
+    },
+    {
+      "date": "2026-12-10",
+      "open": 300.3,
+      "high": 307.17,
+      "low": 291.23,
+      "close": 292.07,
+      "volume": 333332
     }
   ]
 }

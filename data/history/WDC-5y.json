@@ -3,22 +3,14 @@
   "sourceSymbol": "wdc",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-10T11:22:54Z",
+  "retrievedAt": "2026-12-11T12:10:14Z",
   "fundamentals": {
-    "marketCap": 116796346393.0,
+    "marketCap": 112330669794.0,
     "revenue": 12919000000.0,
     "revenuePeriod": "7/3/2026",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-11-30",
-      "open": 44.4817,
-      "high": 45.1938,
-      "low": 43.4097,
-      "close": 44.2903,
-      "volume": 4793025
-    },
     {
       "date": "2021-12-01",
       "open": 44.9871,
@@ -10106,6 +10098,14 @@
       "low": 294.22,
       "close": 315.12,
       "volume": 5087296
+    },
+    {
+      "date": "2026-12-10",
+      "open": 307.57,
+      "high": 321.8,
+      "low": 296.23,
+      "close": 296.74,
+      "volume": 3858925
     }
   ]
 }

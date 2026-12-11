@@ -3,17 +3,9 @@
   "sourceSymbol": "dia",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-10T11:22:37Z",
+  "retrievedAt": "2026-12-11T12:09:50Z",
   "fundamentals": null,
   "prices": [
-    {
-      "date": "2021-11-30",
-      "open": 348.7,
-      "high": 350.01,
-      "low": 344.36,
-      "close": 344.9,
-      "volume": 9543521
-    },
     {
       "date": "2021-12-01",
       "open": 348.04,
@@ -10101,6 +10093,14 @@
       "low": 501.67,
       "close": 507.6,
       "volume": 3024414
+    },
+    {
+      "date": "2026-12-10",
+      "open": 501.74,
+      "high": 505.13,
+      "low": 491.31,
+      "close": 491.58,
+      "volume": 4604621
     }
   ]
 }
