@@ -3,9 +3,9 @@
   "sourceSymbol": "sndk",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-11T12:10:05Z",
+  "retrievedAt": "2026-12-12T12:22:06Z",
   "fundamentals": {
-    "marketCap": 111933122344.0,
+    "marketCap": 109530194060.0,
     "revenue": 20248000000.0,
     "revenuePeriod": "7/3/2026",
     "source": "Nasdaq summary and annual financials"
@@ -3682,6 +3682,14 @@
       "low": 84.3,
       "close": 85.43,
       "volume": 98438580
+    },
+    {
+      "date": "2026-12-11",
+      "open": 86.615,
+      "high": 87.56,
+      "low": 82.62,
+      "close": 85.59,
+      "volume": 92422560
     }
   ]
 }
