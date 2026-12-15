@@ -3,30 +3,14 @@
   "sourceSymbol": "klac",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-12T12:22:12Z",
+  "retrievedAt": "2026-12-15T16:53:22Z",
   "fundamentals": {
-    "marketCap": 184981576897.0,
+    "marketCap": 177033506043.0,
     "revenue": 13579476000.0,
     "revenuePeriod": "6/30/2026",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-12-02",
-      "open": 40.872,
-      "high": 41.587,
-      "low": 40.121,
-      "close": 40.253,
-      "volume": 16100030
-    },
-    {
-      "date": "2021-12-03",
-      "open": 40.762,
-      "high": 41.091,
-      "low": 39.461,
-      "close": 40.068,
-      "volume": 13130730
-    },
     {
       "date": "2021-12-06",
       "open": 40.292,
@@ -10106,6 +10090,14 @@
       "low": 136.4,
       "close": 142.1,
       "volume": 9828109
+    },
+    {
+      "date": "2026-12-14",
+      "open": 141.04,
+      "high": 143.28,
+      "low": 135.16,
+      "close": 135.3,
+      "volume": 11741830
     }
   ]
 }
