@@ -3,22 +3,14 @@
   "sourceSymbol": "msft",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-18T02:31:31Z",
+  "retrievedAt": "2026-12-19T02:23:55Z",
   "fundamentals": {
-    "marketCap": 3261584647238.0,
+    "marketCap": 3357753866687.0,
     "revenue": 331839000000.0,
     "revenuePeriod": "6/30/2026",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-12-08",
-      "open": 335.31,
-      "high": 335.5,
-      "low": 330.8,
-      "close": 334.97,
-      "volume": 24760990
-    },
     {
       "date": "2021-12-09",
       "open": 334.41,
@@ -10106,6 +10098,14 @@
       "low": 430.91,
       "close": 439.2,
       "volume": 35647590
+    },
+    {
+      "date": "2026-12-18",
+      "open": 445.22,
+      "high": 453.76,
+      "low": 441.78,
+      "close": 452.15,
+      "volume": 62871070
     }
   ]
 }
