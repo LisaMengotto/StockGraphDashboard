@@ -3,17 +3,9 @@
   "sourceSymbol": "qqq",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-24T03:31:26Z",
+  "retrievedAt": "2026-12-25T03:14:41Z",
   "fundamentals": null,
   "prices": [
-    {
-      "date": "2021-12-14",
-      "open": 387.3,
-      "high": 390.09,
-      "low": 383.63,
-      "close": 388.2,
-      "volume": 75199180
-    },
     {
       "date": "2021-12-15",
       "open": 387.94,
@@ -10101,6 +10093,14 @@
       "low": 666.39,
       "close": 677.26,
       "volume": 30678520
+    },
+    {
+      "date": "2026-12-24",
+      "open": 679.05,
+      "high": 683.4863,
+      "low": 678.54,
+      "close": 680.84,
+      "volume": 18437090
     }
   ]
 }
