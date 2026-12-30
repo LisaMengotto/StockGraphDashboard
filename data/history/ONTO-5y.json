@@ -3,9 +3,9 @@
   "sourceSymbol": "onto",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-29T04:45:54Z",
+  "retrievedAt": "2026-12-30T03:35:34Z",
   "fundamentals": {
-    "marketCap": 8589757225.0,
+    "marketCap": 8206408631.0,
     "revenue": 1005263000.0,
     "revenuePeriod": "1/3/2026",
     "source": "Nasdaq summary and annual financials"
@@ -10090,6 +10090,14 @@
       "low": 166.19,
       "close": 175.0,
       "volume": 597044
+    },
+    {
+      "date": "2026-12-29",
+      "open": 172.2,
+      "high": 174.98,
+      "low": 166.83,
+      "close": 167.19,
+      "volume": 810624
     }
   ]
 }
