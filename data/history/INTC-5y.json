@@ -3,22 +3,14 @@
   "sourceSymbol": "intc",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-30T03:35:39Z",
+  "retrievedAt": "2026-12-31T03:46:09Z",
   "fundamentals": {
-    "marketCap": 305612500000.0,
+    "marketCap": 300669550000.0,
     "revenue": 52853000000.0,
     "revenuePeriod": "12/27/2025",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-12-20",
-      "open": 49.91,
-      "high": 50.13,
-      "low": 48.96,
-      "close": 49.6,
-      "volume": 30140280
-    },
     {
       "date": "2021-12-21",
       "open": 49.94,
@@ -10098,6 +10090,14 @@
       "low": 57.23,
       "close": 57.5,
       "volume": 59125870
+    },
+    {
+      "date": "2026-12-30",
+      "open": 57.78,
+      "high": 58.18,
+      "low": 56.2,
+      "close": 56.57,
+      "volume": 56034170
     }
   ]
 }

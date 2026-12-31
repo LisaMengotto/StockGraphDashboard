@@ -3,22 +3,14 @@
   "sourceSymbol": "amkr",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-30T03:35:37Z",
+  "retrievedAt": "2026-12-31T03:46:07Z",
   "fundamentals": {
-    "marketCap": 7492541064.0,
+    "marketCap": 7392177938.0,
     "revenue": 6707981000.0,
     "revenuePeriod": "12/31/2025",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-12-20",
-      "open": 21.6,
-      "high": 22.005,
-      "low": 21.07,
-      "close": 21.77,
-      "volume": 765304
-    },
     {
       "date": "2021-12-21",
       "open": 22.42,
@@ -10098,6 +10090,14 @@
       "low": 30.0405,
       "close": 30.235,
       "volume": 2527649
+    },
+    {
+      "date": "2026-12-30",
+      "open": 30.24,
+      "high": 30.38,
+      "low": 29.64,
+      "close": 29.83,
+      "volume": 2135985
     }
   ]
 }
