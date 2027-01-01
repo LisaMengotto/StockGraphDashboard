@@ -3,22 +3,14 @@
   "sourceSymbol": "tmo",
   "years": 5,
   "source": "Nasdaq daily historical prices",
-  "retrievedAt": "2026-12-31T03:46:05Z",
+  "retrievedAt": "2027-01-01T03:52:53Z",
   "fundamentals": {
-    "marketCap": 268546195968.0,
+    "marketCap": 266904810672.0,
     "revenue": 44556000000.0,
     "revenuePeriod": "12/31/2025",
     "source": "Nasdaq summary and annual financials"
   },
   "prices": [
-    {
-      "date": "2021-12-21",
-      "open": 648.64,
-      "high": 650.0,
-      "low": 635.69,
-      "close": 645.34,
-      "volume": 1201003
-    },
     {
       "date": "2021-12-22",
       "open": 648.72,
@@ -10098,6 +10090,14 @@
       "low": 721.39,
       "close": 724.79,
       "volume": 1300981
+    },
+    {
+      "date": "2026-12-31",
+      "open": 723.31,
+      "high": 724.77,
+      "low": 715.51,
+      "close": 720.36,
+      "volume": 1075656
     }
   ]
 }
